@@ -76,14 +76,17 @@ const Collector = struct {
                 try writer.print("{d}d", .{self.days});
                 levels -= 1;
             }
+
             if (self.hours > 0 and levels >= 1) {
                 try writer.print("{d}h", .{self.hours});
                 levels -= 1;
             }
+
             if (self.minutes > 0 and levels >= 1) {
                 try writer.print("{d}m", .{self.minutes});
                 levels -= 1;
             }
+
             if (levels >= 1) {
                 try writer.print("{d}s", .{self.seconds});
                 levels -= 1;
