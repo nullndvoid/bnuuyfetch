@@ -1,0 +1,12 @@
+.{
+    .name = .bnuuyfetch,
+    .version = "0.1.0",
+    .fingerprint = 0x903f4e2262fc7152,
+    .minimum_zig_version = "0.16.0-dev.2637+6a9510c0e",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
